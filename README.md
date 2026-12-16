@@ -1,175 +1,90 @@
+# Olá, sou o Jou!
 
-<div align="center">
+**Data Analytics · Python · SQL · Automação de processos**
 
-# 👋 Olá, eu sou Jou Borges!
+Transformo problemas de negócio em projetos de dados e soluções tecnológicas.
 
-### Data Analytics • Python • SQL • Desenvolvimento Web
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionatanborges)
 
-**Transformando problemas operacionais em soluções orientadas a dados.**
+## Sobre mim
 
-<a href="https://www.linkedin.com/in/dionatanborges">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:johnny_brassat@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/>
-</a>
+Sou graduando em Banco de Dados, com foco em Data Analytics, pela PUCRS. Minha experiência profissional reúne análise de informações, gestão operacional, prevenção a fraudes e melhoria de processos.
 
-</div>
+Estou direcionando minha carreira para tecnologia, combinando conhecimento de negócio com programação, análise de dados e automação. Meus projetos exploram problemas reais, com atenção à qualidade dos dados, à confiabilidade dos resultados e à experiência de quem utiliza as soluções.
 
----
+## Projetos em destaque
 
-## 👨‍💻 Sobre mim
+### Fraud Analytics
 
-Sou graduando em **Banco de Dados, com foco em Data Analytics, pela PUCRS**, com experiência profissional em Departamento Pessoal, gestão operacional, análise de informações e prevenção a fraudes.
+**Python · Pandas · Scikit-learn · Jupyter · Chart.js**
 
-Minha trajetória envolve problemas que exigem cruzamento de dados, identificação de inconsistências, definição de indicadores e melhoria de processos.
+Projeto público de análise de transações financeiras e detecção experimental de fraudes. Combina análise exploratória, classificação de eventos raros e visualização interativa de indicadores.
 
-Atualmente, estou direcionando minha carreira para a área de tecnologia, aprofundando meus conhecimentos em **Python, SQL, análise de dados e Machine Learning**.
+A base contém **284.807 transações**, das quais **492 são fraudulentas (0,17%)**.
 
-Também possuo conhecimentos em **HTML, CSS e JavaScript**, que aplico na construção de interfaces e dashboards.
+| Modelo | Precision | Recall | F1-score |
+| --- | ---: | ---: | ---: |
+| Regressão Logística V2 | 28,37% | 80,81% | 41,99% |
+| Random Forest | 92,41% | 73,74% | 82,02% |
 
-Meu objetivo é combinar experiência de negócio com autonomia técnica para desenvolver soluções orientadas a dados.
+Resultados experimentais em uma mesma amostra de validação, com limiares distintos. A comparação investiga o equilíbrio entre fraudes não detectadas e alertas indevidos; não constitui validação para produção.
 
----
+[Acessar dashboard](https://jouborges.github.io/tech-guide/) · [Código e documentação](https://github.com/jouborges/tech-guide/tree/main/fraud-analytics)
 
-## 🚀 Projetos em destaque
+### Sistema de Auditoria de Jornada
 
-### 💳 Fraud Analytics | Detecção de Fraudes Financeiras
+**Python · Pandas · SQLite · Dash · Plotly**
 
-**Python • Pandas • Scikit-learn • Jupyter • JavaScript**
+Solução corporativa para conciliar registros de ponto, rastreamento veicular e abastecimento, identificar inconsistências e apoiar auditorias e decisões operacionais.
 
-Projeto público de Data Analytics e Machine Learning, desenvolvido como parte do meu aprendizado prático em programação e análise de dados.
+- Processamento e conciliação de múltiplas fontes de dados.
+- Regras de negócio, indicadores e rastreabilidade de evidências.
+- Persistência, controle de acesso, testes de regressão e integração contínua.
 
-Utilizo uma base de **284.807 transações financeiras**, incluindo 492 transações fraudulentas, para investigar padrões e desenvolver modelos experimentais de classificação.
+Minha atuação envolve a concepção da solução, a definição de regras de negócio, a validação dos resultados e a condução do desenvolvimento com apoio de ferramentas de IA.
 
-**Principais entregas:**
+*Projeto privado, em desenvolvimento e homologação. Demonstração de portfólio planejada, condicionada à autorização e à proteção das informações corporativas.*
 
-- Análise exploratória com Python e Pandas.
-- Investigação de padrões e distribuição de transações.
-- Treinamento de Regressão Logística com Scikit-learn.
-- Avaliação de precisão, recall, F1-score e matriz de confusão.
-- Dashboard interativo com HTML, CSS, JavaScript e Chart.js.
-- Documentação técnica e roadmap de desenvolvimento.
+### Gestão de Pendências de Ponto
 
-**Resultados experimentais no conjunto de teste:**
+**Python · FastAPI · SQLAlchemy · SQLite · Alembic**
 
-| Precisão | Recall | F1-score |
-|:---:|:---:|:---:|
-| **30,42%** | **88,78%** | **45,31%** |
+Aplicação para automatizar o tratamento de pendências operacionais por meio da importação de planilhas, controle de duplicidades, histórico de ocorrências e persistência de dados.
 
-> Resultados exploratórios. O modelo não foi validado para uso em produção.
+*Projeto privado em versão beta.*
 
-<p align="center">
-  <a href="https://jouborges.github.io/tech-guide/">
-    <img src="https://img.shields.io/badge/ABRIR_DASHBOARD-238636?style=for-the-badge&logo=githubpages&logoColor=white" alt="Abrir dashboard"/>
-  </a>
-  <a href="https://github.com/jouborges/tech-guide/tree/main/fraud-analytics">
-    <img src="https://img.shields.io/badge/CÓDIGO_E_DOCUMENTAÇÃO-30363D?style=for-the-badge&logo=github&logoColor=white" alt="Código e documentação"/>
-  </a>
-</p>
+### Outros projetos em desenvolvimento
 
----
+| Projeto | Proposta |
+| --- | --- |
+| Autonomous AI Engineer | Plataforma experimental de observabilidade e diagnóstico determinístico, com evolução planejada para agentes de IA supervisionados. |
+| Sintonia | Aplicação web social de compartilhamento musical, com autenticação, persistência e interações entre usuários. |
 
-### 🚛 Sistema de Auditoria de Jornada | Inteligência Operacional
+Ambos são projetos privados em evolução.
 
-**Python • Pandas • SQLite • Dash • Plotly**
-
-Projeto corporativo privado voltado à auditoria de jornadas de motoristas, utilizando diferentes fontes de dados para apoiar análises operacionais.
-
-A solução cruza informações de registros de ponto, rastreamento veicular e abastecimento, permitindo identificar divergências e investigar inconsistências.
-
-**Minha atuação:**
-
-- Idealização da solução e identificação dos problemas operacionais.
-- Definição de regras de negócio e critérios de auditoria.
-- Estruturação de indicadores e processos de análise.
-- Validação dos resultados e investigação de inconsistências.
-- Condução do desenvolvimento com apoio de ferramentas de inteligência artificial.
-
-> Projeto privado. Código-fonte, dados corporativos e informações de colaboradores não são disponibilizados publicamente.
-
----
-
-## 🛠️ Tecnologias e ferramentas
-
-### 🐍 Programação e análise de dados
+## Tecnologias
 
 <p>
-  <img src="https://skillicons.dev/icons?i=python&theme=dark" alt="Python"/>
-  <img src="https://skillicons.dev/icons?i=sklearn&theme=dark" alt="Scikit-learn"/>
+  <img src="https://skillicons.dev/icons?i=python,sqlite,fastapi,js,html,css,git,github,githubactions&theme=dark" alt="Python, SQLite, FastAPI, JavaScript, HTML, CSS, Git, GitHub e GitHub Actions" />
 </p>
 
-**Bibliotecas e ambiente:** Pandas, NumPy e Jupyter Notebook.
+| Área | Tecnologias utilizadas nos projetos |
+| --- | --- |
+| Dados e análise | Python, Pandas, NumPy, Jupyter |
+| Machine Learning | Scikit-learn |
+| Persistência | SQLite, SQLAlchemy, Alembic |
+| Visualização | Dash, Plotly, Chart.js |
+| Desenvolvimento | FastAPI, HTML, CSS, JavaScript |
+| Qualidade e versionamento | Git, GitHub Actions, Pytest, unittest |
 
-### 🌐 Desenvolvimento Web
+**Em aprofundamento:** SQL, estatística, Machine Learning, PostgreSQL, Power BI e engenharia de dados.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js&theme=dark" alt="HTML, CSS e JavaScript"/>
-</p>
+## Formação e interesses profissionais
 
-Conhecimentos em desenvolvimento de interfaces web e construção de dashboards interativos.
+**Banco de Dados — Data Analytics** · PUCRS (em andamento)
 
-### 🗄️ Banco de Dados
-
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlite,mysql,postgres&theme=dark" alt="SQLite, MySQL e PostgreSQL"/>
-</p>
-
-**Foco de estudo:** SQL e modelagem de dados.
-
-### 📊 Visualização e Business Intelligence
-
-<p>
-  <img src="https://skillicons.dev/icons?i=matlab&theme=dark" alt="Ferramentas de análise"/>
-</p>
-
-**Ferramentas:** Plotly, Chart.js, Power BI e Excel.
-
-### ⚙️ Desenvolvimento e versionamento
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,githubactions&theme=dark" alt="Git, GitHub, VS Code e GitHub Actions"/>
-</p>
+Data Analytics · Fraud Analytics · Business Intelligence · Inteligência operacional · Automação de processos
 
 ---
 
-## 💼 Experiência profissional
-
-Minha experiência combina conhecimento de negócio, análise de informações e melhoria de processos.
-
-| Área | Experiência |
-|---|---|
-| Departamento Pessoal | Controle e análise de jornadas, horas extras e indicadores operacionais |
-| Recursos Humanos | Gestão de informações, conferência de registros e processos administrativos |
-| Risco e prevenção a fraudes | Monitoramento de ocorrências, identificação de inconsistências e análise de riscos |
-| Qualidade e atendimento | Acompanhamento de indicadores e melhoria de processos |
-
----
-
-## 🎓 Formação
-
-**Banco de Dados — Data Analytics**  
-Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)
-
-*Graduação em andamento.*
-
-**Conhecimentos complementares:** Excel avançado, Python, SQL, Power BI, LGPD e metodologias ágeis.
-
----
-
-<div align="center">
-
-### 🤝 Vamos nos conectar?
-
-<a href="https://www.linkedin.com/in/dionatanborges">
-  <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-<a href="mailto:johnny_brassat@hotmail.com">
-  <img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=microsoftoutlook&logoColor=white" alt="E-mail"/>
-</a>
-
-<br/>
-
-<sub>Dados, processos e tecnologia aplicados a problemas reais.</sub>
-
-</div>
+[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/dionatanborges)
