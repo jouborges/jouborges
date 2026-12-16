@@ -157,19 +157,6 @@ Pontifícia Universidade Católica do Rio Grande do Sul (PUCRS)
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img
-  src="https://github-readme-stats.vercel.app/api?username=jouborges&show_icons=true&hide_border=true&theme=transparent"
-  alt="Estatísticas do GitHub"
-/>
-
-</div>
-
----
-
 <div align="center">
 
 ### 🤝 Vamos nos conectar?
