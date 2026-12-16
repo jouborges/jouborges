@@ -1,10 +1,15 @@
+<div align="center">
+
 # Olá, sou o Jou!
 
-**Data Analytics · Python · SQL · Automação de processos**
+### Data Analytics · Python · SQL · Automação de Processos
 
-Transformo problemas de negócio em projetos de dados e soluções tecnológicas.
+**Transformando problemas de negócio em soluções orientadas a dados.**
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionatanborges)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionatanborges)
+
+</div>
+
 
 ## Sobre mim
 
@@ -29,7 +34,8 @@ A base contém **284.807 transações**, das quais **492 são fraudulentas (0,17
 
 Resultados experimentais em uma mesma amostra de validação, com limiares distintos. A comparação investiga o equilíbrio entre fraudes não detectadas e alertas indevidos; não constitui validação para produção.
 
-[Acessar dashboard](https://jouborges.github.io/tech-guide/) · [Código e documentação](https://github.com/jouborges/tech-guide/tree/main/fraud-analytics)
+[![Dashboard](https://img.shields.io/badge/Dashboard-238636?style=flat-square&logo=githubpages&logoColor=white)](https://jouborges.github.io/tech-guide/)
+[![Código e documentação](https://img.shields.io/badge/Código_e_documentação-30363D?style=flat-square&logo=github&logoColor=white)](https://github.com/jouborges/tech-guide/tree/main/fraud-analytics)
 
 ### Sistema de Auditoria de Jornada
 
@@ -87,4 +93,10 @@ Data Analytics · Fraud Analytics · Business Intelligence · Inteligência oper
 
 ---
 
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/dionatanborges)
+<div align="center">
+
+### Vamos nos conectar?
+
+[![LinkedIn](https://img.shields.io/badge/Conecte--se_comigo_no_LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dionatanborges)
+
+</div>
